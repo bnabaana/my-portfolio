@@ -94,6 +94,12 @@ button {
   text-decoration: none;
 }
 
+.brand-image {
+  width: 30x;
+  height: 30px;
+  border-radius: 8px;
+}
+
 nav {
   display: flex;
   flex-wrap: wrap;
