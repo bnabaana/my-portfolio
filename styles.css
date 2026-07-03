@@ -95,9 +95,10 @@ button {
 }
 
 .brand-image {
-  width: 30x;
+  width: 30px;
   height: 30px;
   border-radius: 8px;
+  display: block;
 }
 
 nav {
